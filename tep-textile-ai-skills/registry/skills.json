@@ -1,0 +1,157 @@
+{
+  "registry_version": "1.0.0",
+  "publisher": "Textile Exporters Pakistan",
+  "skills": [
+    {
+      "id": "textile-export-assistant",
+      "name": "Textile Export Assistant",
+      "version": "1.0.0",
+      "status": "implemented-starter",
+      "path": "skills/textile-export-assistant/SKILL.md",
+      "departments": [
+        "export",
+        "international-trade"
+      ],
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ]
+    },
+    {
+      "id": "textile-product-knowledge",
+      "name": "Textile Product Knowledge",
+      "version": "1.0.0",
+      "status": "scaffolded",
+      "path": "skills/textile-product-knowledge/SKILL.md",
+      "departments": [
+        "textile-business"
+      ],
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ]
+    },
+    {
+      "id": "textile-costing-quotation",
+      "name": "Textile Costing & Quotation",
+      "version": "1.0.0",
+      "status": "scaffolded",
+      "path": "skills/textile-costing-quotation/SKILL.md",
+      "departments": [
+        "textile-business"
+      ],
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ]
+    },
+    {
+      "id": "textile-buyer-finder",
+      "name": "Textile Buyer Finder",
+      "version": "1.0.0",
+      "status": "scaffolded",
+      "path": "skills/textile-buyer-finder/SKILL.md",
+      "departments": [
+        "textile-business"
+      ],
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ]
+    },
+    {
+      "id": "textile-merchandising-assistant",
+      "name": "Textile Merchandising Assistant",
+      "version": "1.0.0",
+      "status": "scaffolded",
+      "path": "skills/textile-merchandising-assistant/SKILL.md",
+      "departments": [
+        "textile-business"
+      ],
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ]
+    },
+    {
+      "id": "textile-production-planner",
+      "name": "Textile Production Planner",
+      "version": "1.0.0",
+      "status": "scaffolded",
+      "path": "skills/textile-production-planner/SKILL.md",
+      "departments": [
+        "textile-business"
+      ],
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ]
+    },
+    {
+      "id": "textile-quality-inspector",
+      "name": "Textile Quality Inspector",
+      "version": "1.0.0",
+      "status": "scaffolded",
+      "path": "skills/textile-quality-inspector/SKILL.md",
+      "departments": [
+        "textile-business"
+      ],
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ]
+    },
+    {
+      "id": "textile-procurement-assistant",
+      "name": "Textile Procurement Assistant",
+      "version": "1.0.0",
+      "status": "scaffolded",
+      "path": "skills/textile-procurement-assistant/SKILL.md",
+      "departments": [
+        "textile-business"
+      ],
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ]
+    },
+    {
+      "id": "textile-export-documentation",
+      "name": "Textile Export Documentation",
+      "version": "1.0.0",
+      "status": "scaffolded",
+      "path": "skills/textile-export-documentation/SKILL.md",
+      "departments": [
+        "textile-business"
+      ],
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ]
+    },
+    {
+      "id": "textile-marketing-strategist",
+      "name": "Textile Marketing Strategist",
+      "version": "1.0.0",
+      "status": "scaffolded",
+      "path": "skills/textile-marketing-strategist/SKILL.md",
+      "departments": [
+        "textile-business"
+      ],
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ]
+    }
+  ]
+}

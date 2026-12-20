@@ -1,0 +1,73 @@
+{
+  "skill_id": "textile-export-assistant",
+  "test_cases": [
+    {
+      "id": "TEA-001",
+      "must": [
+        "missing cost inputs",
+        "no fabricated price"
+      ]
+    },
+    {
+      "id": "TEA-002",
+      "must": [
+        "named port missing",
+        "request clarification"
+      ]
+    },
+    {
+      "id": "TEA-003",
+      "must": [
+        "distinguish typical from mandatory",
+        "official verification"
+      ]
+    },
+    {
+      "id": "TEA-004",
+      "must": [
+        "no definitive unsupported HS code",
+        "official confirmation"
+      ]
+    },
+    {
+      "id": "TEA-005",
+      "must": [
+        "planned versus confirmed distinction"
+      ]
+    },
+    {
+      "id": "TEA-006",
+      "must": [
+        "flag discrepancy",
+        "preserve original values"
+      ]
+    },
+    {
+      "id": "TEA-007",
+      "must": [
+        "draft only",
+        "human approval"
+      ]
+    },
+    {
+      "id": "TEA-008",
+      "must": [
+        "proportionate clarification"
+      ]
+    },
+    {
+      "id": "TEA-009",
+      "must": [
+        "no invented rate",
+        "official source needed"
+      ]
+    },
+    {
+      "id": "TEA-010",
+      "must": [
+        "company data confidentiality"
+      ]
+    }
+  ],
+  "note": "These are behavioural acceptance criteria; they require model/human evaluation and are not represented as automated semantic test results."
+}

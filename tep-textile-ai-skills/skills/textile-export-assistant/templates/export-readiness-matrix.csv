@@ -1,0 +1,7 @@
+Item,Category,Required by,Responsible party,Status,Evidence/source,Due date,Notes
+Commercial invoice,Commercial,To verify,To assign,Not started,,,
+Packing list,Commercial,To verify,To assign,Not started,,,
+Transport document,Transport,Mode-dependent,To assign,Not started,,,
+Certificate of origin,Origin,Scheme/jurisdiction-dependent,To assign,Not started,,,
+Inspection or test report,Quality,Buyer/product-dependent,To assign,Not started,,,
+Customs declaration,Customs,Official-rule-dependent,To assign,Not started,,,
